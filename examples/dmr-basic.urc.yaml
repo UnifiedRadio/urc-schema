@@ -1,0 +1,27 @@
+urc_version: "1.0"
+profile:
+  name: "DMR Sample"
+  region: "JP"
+  owner_type: personal
+  compliance_mode: true
+  channels:
+    - id: ch001
+      name: "DMR-GLOBAL"
+      mode: dmr
+      rx_freq_mhz: 430.000
+      tx_freq_mhz: 430.000
+      power: high
+      bandwidth: narrow
+      tags: [dmr, global]
+      dmr:
+        color_code: 1
+        time_slot: 1
+        talkgroup_id: 91
+        contact_ref: "tg91"
+        rx_group_ref: "rg_world"
+        zone_ref: "zone_dmr"
+
+  devices:
+    - model: tyt_md380
+      transport: serial
+      adapter: qdmr

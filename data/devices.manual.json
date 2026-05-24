@@ -1,0 +1,61 @@
+{
+  "_comment": "Manual additions/overrides merged by scripts/sync-chirp-models.py. Keep this small and factual.",
+  "manual_models": [
+    {
+      "urm_id": "xiaomi_wt2",
+      "chirp_driver": null,
+      "vendor": "Xiaomi",
+      "model": "Walkie Talkie 2",
+      "aliases": ["xiaomi_walkie_talkie_2", "xiaomi_mijia_walkie_talkie"],
+      "freq_ranges_mhz": [[400, 470]],
+      "max_channels": 16,
+      "max_name_chars": 10,
+      "valid_modes": ["FM"],
+      "transport": "ble",
+      "baud_rate": null
+    },
+    {
+      "_note": "UV-U10 猎鹰: 128ch dual-band, IP45, 10W, 4000mAh+. Right-side port is USB charging+earphone combo; K-head programming cable needed (not included). chirp_driver pending CHIRP-next validation. max_channels=128 confirmed from official product page.",
+      "urm_id": "baofeng_uvu10",
+      "chirp_driver": null,
+      "vendor": "Baofeng",
+      "model": "UV-U10",
+      "aliases": ["baofeng_uv_u10", "uv_u10", "baofeng_falcon", "uvu10"],
+      "freq_ranges_mhz": [[136.0, 174.0], [400.0, 520.0]],
+      "max_channels": 128,
+      "max_name_chars": 11,
+      "valid_modes": ["FM", "NFM"],
+      "transport": "serial",
+      "baud_rate": 57600
+    },
+    {
+      "_note": "极蜂 A208 小语: compact UHF, likely BF-888S protocol — chirp_driver unconfirmed, templates only until validated.",
+      "urm_id": "jifeng_a208",
+      "chirp_driver": null,
+      "vendor": "Jifeng",
+      "model": "A208",
+      "aliases": ["jifeng_a208", "geofox_a208", "a208", "jifeng_xiaoyu"],
+      "freq_ranges_mhz": [[400.0, 470.0]],
+      "max_channels": 16,
+      "max_name_chars": 6,
+      "valid_modes": ["FM", "NFM"],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "_note": "极蜂 A108Plus (型号A108): BLE-only programming via 极蜂对讲 App, NO serial K-head. freq 430-440 MHz confirmed from official spec sheet. Supports OTA channel copy with Xiaomi Walkie Talkie Lite. Micro-USB charging, 3.5mm earphone, 16ch, 5W, 3350mAh. BLE protocol proprietary — needs reverse engineering before URM write support.",
+      "urm_id": "jifeng_a108plus",
+      "chirp_driver": null,
+      "vendor": "Jifeng",
+      "model": "A108Plus",
+      "aliases": ["jifeng_a108_plus", "a108plus", "geofox_a108plus"],
+      "freq_ranges_mhz": [[430.0, 440.0]],
+      "max_channels": 16,
+      "max_name_chars": 6,
+      "valid_modes": ["FM", "NFM"],
+      "transport": "ble",
+      "baud_rate": null
+    }
+  ],
+  "overrides": {}
+}

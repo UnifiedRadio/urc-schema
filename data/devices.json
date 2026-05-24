@@ -1,0 +1,1046 @@
+{
+  "_comment": "Hardware specifications extracted from CHIRP-next and curated manually. Frequency ranges, channel counts, and name limits are facts about hardware — not copyrightable expression. See scripts/sync-chirp-models.py for automated update.",
+  "schema_version": "1",
+  "generated_at": "2026-05-24T05:26:24Z",
+  "source": "CHIRP-next + manual curation",
+  "total_models": 36,
+  "models": [
+    {
+      "urm_id": "anytone_atd578uv",
+      "chirp_driver": "AT-D578UV",
+      "vendor": "AnyTone",
+      "model": "AT-D578UV",
+      "aliases": [
+        "anytone_at_d578uv"
+      ],
+      "freq_ranges_mhz": [
+        [
+          136.0,
+          174.0
+        ],
+        [
+          400.0,
+          480.0
+        ]
+      ],
+      "max_channels": 4000,
+      "max_name_chars": 16,
+      "valid_modes": [
+        "FM",
+        "NFM",
+        "DMR"
+      ],
+      "transport": "serial",
+      "baud_rate": 921600
+    },
+    {
+      "urm_id": "anytone_atd878uv",
+      "chirp_driver": "AT-D878UV",
+      "vendor": "AnyTone",
+      "model": "AT-D878UV",
+      "aliases": [
+        "anytone_at_d878uv",
+        "anytone_atd878uvii"
+      ],
+      "freq_ranges_mhz": [
+        [
+          136.0,
+          174.0
+        ],
+        [
+          400.0,
+          480.0
+        ]
+      ],
+      "max_channels": 4000,
+      "max_name_chars": 16,
+      "valid_modes": [
+        "FM",
+        "NFM",
+        "DMR"
+      ],
+      "transport": "serial",
+      "baud_rate": 921600
+    },
+    {
+      "urm_id": "baofeng_bf888s",
+      "chirp_driver": "BF-888S",
+      "vendor": "Baofeng",
+      "model": "BF-888S",
+      "aliases": [
+        "baofeng_bf_888s",
+        "baofeng_bf777s",
+        "baofeng_bf_777s"
+      ],
+      "freq_ranges_mhz": [
+        [
+          400.0,
+          470.0
+        ]
+      ],
+      "max_channels": 16,
+      "max_name_chars": 6,
+      "valid_modes": [
+        "FM",
+        "NFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "baofeng_dm5r",
+      "chirp_driver": "DM-5R",
+      "vendor": "Baofeng",
+      "model": "DM-5R",
+      "aliases": [
+        "baofeng_dm_5r"
+      ],
+      "freq_ranges_mhz": [
+        [
+          136.0,
+          174.0
+        ],
+        [
+          400.0,
+          470.0
+        ]
+      ],
+      "max_channels": 1024,
+      "max_name_chars": 16,
+      "valid_modes": [
+        "FM",
+        "NFM",
+        "DMR"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "baofeng_uv16",
+      "chirp_driver": "UV-16",
+      "vendor": "Baofeng",
+      "model": "UV-16",
+      "aliases": [
+        "baofeng_uv_16"
+      ],
+      "freq_ranges_mhz": [
+        [
+          136.0,
+          174.0
+        ],
+        [
+          400.0,
+          520.0
+        ]
+      ],
+      "max_channels": 999,
+      "max_name_chars": 7,
+      "valid_modes": [
+        "FM",
+        "NFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "baofeng_uv17",
+      "chirp_driver": "UV-17",
+      "vendor": "Baofeng",
+      "model": "UV-17",
+      "aliases": [
+        "baofeng_uv_17",
+        "uv_17"
+      ],
+      "freq_ranges_mhz": [
+        [
+          136.0,
+          174.0
+        ],
+        [
+          400.0,
+          520.0
+        ]
+      ],
+      "max_channels": 999,
+      "max_name_chars": 11,
+      "valid_modes": [
+        "FM",
+        "NFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 57600
+    },
+    {
+      "urm_id": "baofeng_uv21",
+      "chirp_driver": "UV-21",
+      "vendor": "Baofeng",
+      "model": "UV-21",
+      "aliases": [],
+      "freq_ranges_mhz": [
+        [
+          136.0,
+          174.0
+        ],
+        [
+          400.0,
+          520.0
+        ]
+      ],
+      "max_channels": 999,
+      "max_name_chars": 7,
+      "valid_modes": [
+        "FM",
+        "NFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "baofeng_uv5r",
+      "chirp_driver": "UV-5R",
+      "vendor": "Baofeng",
+      "model": "UV-5R",
+      "aliases": [
+        "baofeng_uv_5x",
+        "uv_5x",
+        "retevis_rt5r",
+        "rt5r",
+        "retevis_rt5rv",
+        "rt5rv",
+        "retevis_rt5",
+        "rt5",
+        "rugged_rh5r",
+        "rh5r",
+        "radioddity_uv_5r_ex",
+        "uv_5r_ex",
+        "ansoko_a_5r",
+        "a_5r",
+        "baofeng_uv_5r",
+        "uv_5r"
+      ],
+      "freq_ranges_mhz": [
+        [
+          130.0,
+          176.0
+        ],
+        [
+          220.0,
+          260.0
+        ],
+        [
+          400.0,
+          520.0
+        ]
+      ],
+      "max_channels": 128,
+      "max_name_chars": 7,
+      "valid_modes": [
+        "FM",
+        "NFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "baofeng_uv5x3",
+      "chirp_driver": "UV-5X3",
+      "vendor": "BTECH",
+      "model": "UV-5X3",
+      "aliases": [
+        "btech_uv_5x3",
+        "uv_5x3"
+      ],
+      "freq_ranges_mhz": [
+        [
+          130.0,
+          180.0
+        ],
+        [
+          220.0,
+          226.0
+        ],
+        [
+          400.0,
+          521.0
+        ]
+      ],
+      "max_channels": 128,
+      "max_name_chars": 7,
+      "valid_modes": [
+        "FM",
+        "NFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "baofeng_uv82",
+      "chirp_driver": "UV-82",
+      "vendor": "Baofeng",
+      "model": "UV-82",
+      "aliases": [
+        "baofeng_uv_82",
+        "uv_82"
+      ],
+      "freq_ranges_mhz": [
+        [
+          130.0,
+          176.0
+        ],
+        [
+          220.0,
+          260.0
+        ],
+        [
+          400.0,
+          521.0
+        ]
+      ],
+      "max_channels": 128,
+      "max_name_chars": 7,
+      "valid_modes": [
+        "FM",
+        "NFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "baofeng_uvu10",
+      "chirp_driver": null,
+      "vendor": "Baofeng",
+      "model": "UV-U10",
+      "aliases": [
+        "baofeng_uv_u10",
+        "uv_u10",
+        "baofeng_falcon",
+        "uvu10"
+      ],
+      "freq_ranges_mhz": [
+        [
+          136.0,
+          174.0
+        ],
+        [
+          400.0,
+          520.0
+        ]
+      ],
+      "max_channels": 128,
+      "max_name_chars": 11,
+      "valid_modes": [
+        "FM",
+        "NFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 57600
+    },
+    {
+      "urm_id": "btech_uv50x3",
+      "chirp_driver": "UV-50X3",
+      "vendor": "BTECH",
+      "model": "UV-50X3",
+      "aliases": [
+        "btech_uv_50x3",
+        "uv_50x3"
+      ],
+      "freq_ranges_mhz": [
+        [
+          108.0,
+          136.0
+        ],
+        [
+          136.0,
+          174.0
+        ],
+        [
+          174.0,
+          250.0
+        ],
+        [
+          222.0,
+          225.0
+        ],
+        [
+          300.0,
+          400.0
+        ],
+        [
+          400.0,
+          480.0
+        ],
+        [
+          480.0,
+          520.0
+        ]
+      ],
+      "max_channels": 500,
+      "max_name_chars": 6,
+      "valid_modes": [
+        "FM",
+        "AUTO",
+        "NFM",
+        "AM"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "icom_ict70a",
+      "chirp_driver": "IC-T70A",
+      "vendor": "Icom",
+      "model": "IC-T70A",
+      "aliases": [
+        "icom_ic_t70a"
+      ],
+      "freq_ranges_mhz": [
+        [
+          136.0,
+          174.0
+        ],
+        [
+          400.0,
+          470.0
+        ]
+      ],
+      "max_channels": 200,
+      "max_name_chars": 8,
+      "valid_modes": [
+        "FM",
+        "NFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "icom_icv86",
+      "chirp_driver": "IC-V86",
+      "vendor": "Icom",
+      "model": "IC-V86",
+      "aliases": [
+        "icom_ic_v86",
+        "ic_v86"
+      ],
+      "freq_ranges_mhz": [
+        [
+          136.0,
+          174.0
+        ]
+      ],
+      "max_channels": 200,
+      "max_name_chars": 5,
+      "valid_modes": [
+        "FM",
+        "NFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "jifeng_a108plus",
+      "chirp_driver": null,
+      "vendor": "Jifeng",
+      "model": "A108Plus",
+      "aliases": [
+        "jifeng_a108_plus",
+        "a108plus",
+        "geofox_a108plus"
+      ],
+      "freq_ranges_mhz": [
+        [
+          430.0,
+          440.0
+        ]
+      ],
+      "max_channels": 16,
+      "max_name_chars": 6,
+      "valid_modes": [
+        "FM",
+        "NFM"
+      ],
+      "transport": "ble",
+      "baud_rate": null
+    },
+    {
+      "urm_id": "jifeng_a208",
+      "chirp_driver": null,
+      "vendor": "Jifeng",
+      "model": "A208",
+      "aliases": [
+        "jifeng_a208",
+        "geofox_a208",
+        "a208",
+        "jifeng_xiaoyu"
+      ],
+      "freq_ranges_mhz": [
+        [
+          400.0,
+          470.0
+        ]
+      ],
+      "max_channels": 16,
+      "max_name_chars": 6,
+      "valid_modes": [
+        "FM",
+        "NFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "kenwood_thd74",
+      "chirp_driver": "TH-D74",
+      "vendor": "Kenwood",
+      "model": "TH-D74",
+      "aliases": [
+        "kenwood_th_d74"
+      ],
+      "freq_ranges_mhz": [
+        [
+          136.0,
+          174.0
+        ],
+        [
+          216.0,
+          260.0
+        ],
+        [
+          400.0,
+          524.0
+        ]
+      ],
+      "max_channels": 1000,
+      "max_name_chars": 8,
+      "valid_modes": [
+        "FM",
+        "NFM",
+        "AM"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "kenwood_thf6a",
+      "chirp_driver": "TH-F6A",
+      "vendor": "Kenwood",
+      "model": "TH-F6A",
+      "aliases": [
+        "kenwood_th_f6a"
+      ],
+      "freq_ranges_mhz": [
+        [
+          50.0,
+          54.0
+        ],
+        [
+          144.0,
+          148.0
+        ],
+        [
+          430.0,
+          450.0
+        ]
+      ],
+      "max_channels": 600,
+      "max_name_chars": 8,
+      "valid_modes": [
+        "FM",
+        "NFM",
+        "AM",
+        "SSB"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "kenwood_thk20a",
+      "chirp_driver": "TH-K20A",
+      "vendor": "Kenwood",
+      "model": "TH-K20A",
+      "aliases": [
+        "kenwood_th_k20a"
+      ],
+      "freq_ranges_mhz": [
+        [
+          136.0,
+          174.0
+        ]
+      ],
+      "max_channels": 200,
+      "max_name_chars": 6,
+      "valid_modes": [
+        "FM",
+        "NFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "linton_lt6100",
+      "chirp_driver": "LT-6100",
+      "vendor": "Linton",
+      "model": "LT-6100",
+      "aliases": [
+        "linton_lt_6100"
+      ],
+      "freq_ranges_mhz": [
+        [
+          136.0,
+          174.0
+        ],
+        [
+          400.0,
+          470.0
+        ]
+      ],
+      "max_channels": 128,
+      "max_name_chars": 8,
+      "valid_modes": [
+        "FM",
+        "NFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "motorola_cls1410",
+      "chirp_driver": "CLS1410",
+      "vendor": "Motorola",
+      "model": "CLS1410",
+      "aliases": [
+        "motorola_cls1110",
+        "motorola_cls_1410"
+      ],
+      "freq_ranges_mhz": [
+        [
+          461.0,
+          468.0
+        ]
+      ],
+      "max_channels": 4,
+      "max_name_chars": 8,
+      "valid_modes": [
+        "FM",
+        "NFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 19200
+    },
+    {
+      "urm_id": "puxing_px888",
+      "chirp_driver": "PX-888",
+      "vendor": "Puxing",
+      "model": "PX-888",
+      "aliases": [
+        "puxing_px_888"
+      ],
+      "freq_ranges_mhz": [
+        [
+          136.0,
+          174.0
+        ],
+        [
+          400.0,
+          470.0
+        ]
+      ],
+      "max_channels": 128,
+      "max_name_chars": 6,
+      "valid_modes": [
+        "FM",
+        "NFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "qyt_kt8900",
+      "chirp_driver": "KT-8900",
+      "vendor": "QYT",
+      "model": "KT-8900",
+      "aliases": [
+        "qyt_kt_8900",
+        "qyt_kt8900d",
+        "luiton_lt_580"
+      ],
+      "freq_ranges_mhz": [
+        [
+          136.0,
+          174.0
+        ],
+        [
+          400.0,
+          480.0
+        ]
+      ],
+      "max_channels": 200,
+      "max_name_chars": 7,
+      "valid_modes": [
+        "FM",
+        "NFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "radioddity_gd77",
+      "chirp_driver": "GD-77",
+      "vendor": "Radioddity",
+      "model": "GD-77",
+      "aliases": [
+        "radioddity_gd_77",
+        "baofeng_dm_1801"
+      ],
+      "freq_ranges_mhz": [
+        [
+          136.0,
+          174.0
+        ],
+        [
+          400.0,
+          470.0
+        ]
+      ],
+      "max_channels": 1024,
+      "max_name_chars": 16,
+      "valid_modes": [
+        "FM",
+        "NFM",
+        "DMR"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "retevis_h777",
+      "chirp_driver": "H777",
+      "vendor": "Retevis",
+      "model": "H777",
+      "aliases": [
+        "retevis_h777",
+        "h777"
+      ],
+      "freq_ranges_mhz": [
+        [
+          400.0,
+          520.0
+        ]
+      ],
+      "max_channels": 16,
+      "max_name_chars": 6,
+      "valid_modes": [
+        "FM",
+        "NFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "retevis_rt85",
+      "chirp_driver": "RT85",
+      "vendor": "Retevis",
+      "model": "RT85",
+      "aliases": [
+        "retevis_rt85",
+        "rt85"
+      ],
+      "freq_ranges_mhz": [
+        [
+          136.0,
+          174.0
+        ],
+        [
+          400.0,
+          480.0
+        ]
+      ],
+      "max_channels": 200,
+      "max_name_chars": 10,
+      "valid_modes": [
+        "WFM",
+        "FM",
+        "NFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "rugged_gmrs5",
+      "chirp_driver": "GMRS-5",
+      "vendor": "Rugged Radios",
+      "model": "GMRS-5",
+      "aliases": [
+        "rugged_gmrs_5"
+      ],
+      "freq_ranges_mhz": [
+        [
+          462.0,
+          467.0
+        ]
+      ],
+      "max_channels": 22,
+      "max_name_chars": 8,
+      "valid_modes": [
+        "FM",
+        "NFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "tyt_mduv380",
+      "chirp_driver": "MD-UV380",
+      "vendor": "TYT",
+      "model": "MD-UV380",
+      "aliases": [
+        "tyt_md_uv380",
+        "retevis_rt3s"
+      ],
+      "freq_ranges_mhz": [
+        [
+          136.0,
+          174.0
+        ],
+        [
+          400.0,
+          470.0
+        ]
+      ],
+      "max_channels": 3000,
+      "max_name_chars": 16,
+      "valid_modes": [
+        "FM",
+        "NFM",
+        "DMR"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "tyt_thuv8000",
+      "chirp_driver": "TH-UV8000",
+      "vendor": "TYT",
+      "model": "TH-UV8000",
+      "aliases": [
+        "tyt_th_uv8000",
+        "th_uv8000"
+      ],
+      "freq_ranges_mhz": [
+        [
+          87.5,
+          107.9
+        ],
+        [
+          136.0,
+          174.0
+        ],
+        [
+          220.0,
+          260.0
+        ],
+        [
+          400.0,
+          520.0
+        ]
+      ],
+      "max_channels": 128,
+      "max_name_chars": 7,
+      "valid_modes": [
+        "NFM",
+        "FM"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "wouxun_kguv8d",
+      "chirp_driver": "KG-UV8D",
+      "vendor": "Wouxun",
+      "model": "KG-UV8D",
+      "aliases": [
+        "wouxun_kg_uv8d",
+        "kg_uv8d"
+      ],
+      "freq_ranges_mhz": [
+        [
+          134.0,
+          175.0
+        ],
+        [
+          400.0,
+          520.0
+        ]
+      ],
+      "max_channels": 999,
+      "max_name_chars": 8,
+      "valid_modes": [
+        "FM",
+        "NFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 19200
+    },
+    {
+      "urm_id": "wouxun_kguv9d",
+      "chirp_driver": "KG-UV9D",
+      "vendor": "Wouxun",
+      "model": "KG-UV9D",
+      "aliases": [
+        "wouxun_kg_uv9d"
+      ],
+      "freq_ranges_mhz": [
+        [
+          136.0,
+          174.0
+        ],
+        [
+          400.0,
+          512.0
+        ]
+      ],
+      "max_channels": 999,
+      "max_name_chars": 8,
+      "valid_modes": [
+        "FM",
+        "NFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "xiaomi_wt2",
+      "chirp_driver": null,
+      "vendor": "Xiaomi",
+      "model": "Walkie Talkie 2",
+      "aliases": [
+        "xiaomi_walkie_talkie_2",
+        "xiaomi_mijia_walkie_talkie"
+      ],
+      "freq_ranges_mhz": [
+        [
+          400.0,
+          470.0
+        ]
+      ],
+      "max_channels": 16,
+      "max_name_chars": 10,
+      "valid_modes": [
+        "FM"
+      ],
+      "transport": "ble",
+      "baud_rate": null
+    },
+    {
+      "urm_id": "yaesu_ft4xr",
+      "chirp_driver": "FT-4XR",
+      "vendor": "Yaesu",
+      "model": "FT-4XR",
+      "aliases": [
+        "yaesu_ft_4xr",
+        "ft_4xr"
+      ],
+      "freq_ranges_mhz": [
+        [
+          65.0,
+          108.0
+        ],
+        [
+          136.0,
+          174.0
+        ],
+        [
+          400.0,
+          480.0
+        ]
+      ],
+      "max_channels": 200,
+      "max_name_chars": 6,
+      "valid_modes": [
+        "FM",
+        "NFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "yaesu_ft60r",
+      "chirp_driver": "FT-60R",
+      "vendor": "Yaesu",
+      "model": "FT-60R",
+      "aliases": [
+        "yaesu_ft_60r"
+      ],
+      "freq_ranges_mhz": [
+        [
+          137.0,
+          174.0
+        ],
+        [
+          400.0,
+          470.0
+        ]
+      ],
+      "max_channels": 1000,
+      "max_name_chars": 6,
+      "valid_modes": [
+        "FM",
+        "NFM",
+        "AM"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "yaesu_ft65",
+      "chirp_driver": "FT-65",
+      "vendor": "Yaesu",
+      "model": "FT-65",
+      "aliases": [
+        "yaesu_ft_65"
+      ],
+      "freq_ranges_mhz": [
+        [
+          136.0,
+          174.0
+        ],
+        [
+          400.0,
+          480.0
+        ]
+      ],
+      "max_channels": 200,
+      "max_name_chars": 6,
+      "valid_modes": [
+        "FM",
+        "NFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 9600
+    },
+    {
+      "urm_id": "yaesu_vx8r",
+      "chirp_driver": "VX-8R",
+      "vendor": "Yaesu",
+      "model": "VX-8R",
+      "aliases": [
+        "yaesu_vx_8r",
+        "vx_8r"
+      ],
+      "freq_ranges_mhz": [
+        [
+          0.5,
+          999.9
+        ]
+      ],
+      "max_channels": 900,
+      "max_name_chars": 16,
+      "valid_modes": [
+        "FM",
+        "AM",
+        "WFM"
+      ],
+      "transport": "serial",
+      "baud_rate": 38400
+    }
+  ]
+}

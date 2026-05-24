@@ -1,0 +1,13 @@
+{
+  "name": "@openradio/urc-schema",
+  "version": "0.1.0",
+  "private": true,
+  "description": "URC-v1 schema validation tools",
+  "scripts": {
+    "validate:example": "node validators/validate.js examples/analog-basic.urc.yaml"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "js-yaml": "^4.1.0"
+  }
+}

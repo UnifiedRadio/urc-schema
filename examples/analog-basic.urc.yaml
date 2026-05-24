@@ -1,0 +1,37 @@
+urc_version: "1.0"
+profile:
+  name: "Tokyo Outdoor Basic"
+  region: "JP"
+  owner_type: personal
+  compliance_mode: true
+  channels:
+    - id: ch001
+      name: "CALL-433"
+      mode: analog_fm
+      rx_freq_mhz: 433.000
+      tx_freq_mhz: 433.000
+      power: low
+      bandwidth: narrow
+      tags: [outdoor, calling]
+      analog:
+        tone_type: ctcss
+        tone_value_hz: 88.5
+        scan: true
+
+    - id: ch002
+      name: "RELAY-438"
+      mode: analog_fm
+      rx_freq_mhz: 438.500
+      tx_freq_mhz: 433.500
+      power: high
+      bandwidth: narrow
+      tags: [relay, tokyo]
+      analog:
+        tone_type: ctcss
+        tone_value_hz: 141.3
+        scan: true
+
+  devices:
+    - model: baofeng_uv5r
+      transport: serial
+      adapter: chirp

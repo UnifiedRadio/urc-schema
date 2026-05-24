@@ -1,0 +1,44 @@
+urc_version: "1.0"
+profile:
+  name: "Trail Run Support 2026"
+  region: "JP"
+  owner_type: team
+  compliance_mode: true
+  channels:
+    - id: ch001
+      name: "COMMAND"
+      mode: analog_fm
+      rx_freq_mhz: 433.000
+      tx_freq_mhz: 433.000
+      power: high
+      bandwidth: narrow
+      tags: [command, primary]
+      analog: { tone_type: ctcss, tone_value_hz: 100.0, scan: false }
+
+    - id: ch002
+      name: "MEDIC"
+      mode: analog_fm
+      rx_freq_mhz: 433.200
+      tx_freq_mhz: 433.200
+      power: high
+      bandwidth: narrow
+      tags: [medic, emergency]
+      analog: { tone_type: ctcss, tone_value_hz: 100.0, scan: false }
+
+    - id: ch003
+      name: "SCAN-BASE"
+      mode: analog_fm
+      rx_freq_mhz: 144.000
+      tx_freq_mhz: 144.000
+      power: low
+      bandwidth: narrow
+      tags: [scan]
+      analog: { tone_type: none, scan: true }
+
+  devices:
+    - model: baofeng_uv5r
+      transport: serial
+      adapter: chirp
+    - model: xiaomi_walkie_talkie_2
+      transport: ble
+      adapter: xiaomi_ble

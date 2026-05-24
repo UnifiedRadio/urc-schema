@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openradio.io/schemas/urc-v1.json",
+  "title": "URC-v1",
+  "description": "Unified Radio Config v1 — open schema for amateur radio channel configuration",
+  "type": "object",
+  "required": ["urc_version", "profile"],
+  "properties": {
+    "urc_version": { "type": "string", "const": "1.0" },
+    "profile": {
+      "type": "object",
+      "required": ["name", "channels"],
+      "properties": {
+        "id":              { "type": "string" },
+        "name":            { "type": "string" },
+        "region":          { "type": "string", "description": "ISO 3166 country code" },
+        "owner_type":      { "type": "string", "enum": ["personal", "team", "activity"] },
+        "compliance_mode": { "type": "boolean" },
+        "channels": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/Channel" }
+        },
+        "devices": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/DeviceBinding" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "Channel": {
+      "type": "object",
+      "required": ["id", "name", "mode", "rx_freq_mhz", "tx_freq_mhz", "power", "bandwidth"],
+      "properties": {
+        "id":           { "type": "string" },
+        "name":         { "type": "string", "maxLength": 16 },
+        "mode":         { "type": "string", "enum": ["analog_fm", "dmr", "c4fm", "dstar"] },
+        "rx_freq_mhz":  { "type": "number", "exclusiveMinimum": 0 },
+        "tx_freq_mhz":  { "type": "number", "exclusiveMinimum": 0 },
+        "power":        { "type": "string", "enum": ["high", "medium", "low"] },
+        "bandwidth":    { "type": "string", "enum": ["wide", "narrow"] },
+        "tags":         { "type": "array", "items": { "type": "string" } },
+        "analog":       { "$ref": "#/$defs/AnalogFields" },
+        "dmr":          { "$ref": "#/$defs/DmrFields" }
+      }
+    },
+    "AnalogFields": {
+      "type": "object",
+      "required": ["tone_type", "scan"],
+      "properties": {
+        "tone_type":     { "type": "string", "enum": ["none", "ctcss", "dcs"] },
+        "tone_value_hz": { "type": "number" },
+        "scan":          { "type": "boolean" }
+      }
+    },
+    "DmrFields": {
+      "type": "object",
+      "required": ["color_code", "time_slot", "talkgroup_id"],
+      "properties": {
+        "color_code":    { "type": "integer", "minimum": 0, "maximum": 15 },
+        "time_slot":     { "type": "integer", "enum": [1, 2] },
+        "talkgroup_id":  { "type": "integer" },
+        "contact_ref":   { "type": "string" },
+        "rx_group_ref":  { "type": "string" },
+        "zone_ref":      { "type": "string" }
+      }
+    },
+    "DeviceBinding": {
+      "type": "object",
+      "required": ["model", "transport", "adapter"],
+      "properties": {
+        "model":     { "type": "string" },
+        "transport": { "type": "string", "enum": ["serial", "ble", "otg"] },
+        "adapter":   { "type": "string", "enum": ["chirp", "xiaomi_ble", "qdmr", "editcp", "dmrconfig"] }
+      }
+    }
+  }
+}
