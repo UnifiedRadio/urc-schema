@@ -31,7 +31,8 @@
         "DMR"
       ],
       "transport": "serial",
-      "baud_rate": 921600
+      "baud_rate": 921600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "anytone_atd878uv",
@@ -60,7 +61,8 @@
         "DMR"
       ],
       "transport": "serial",
-      "baud_rate": 921600
+      "baud_rate": 921600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "baofeng_bf888s",
@@ -85,7 +87,8 @@
         "NFM"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "baofeng_dm5r",
@@ -113,7 +116,8 @@
         "DMR"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "baofeng_uv16",
@@ -140,7 +144,8 @@
         "NFM"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "baofeng_uv17",
@@ -168,7 +173,8 @@
         "NFM"
       ],
       "transport": "serial",
-      "baud_rate": 57600
+      "baud_rate": 57600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "baofeng_uv21",
@@ -193,7 +199,8 @@
         "NFM"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "baofeng_uv5r",
@@ -239,7 +246,8 @@
         "NFM"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "baofeng_uv5x3",
@@ -271,7 +279,8 @@
         "NFM"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "baofeng_uv82",
@@ -303,7 +312,8 @@
         "NFM"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "baofeng_uvu10",
@@ -333,7 +343,8 @@
         "NFM"
       ],
       "transport": "serial",
-      "baud_rate": 57600
+      "baud_rate": 57600,
+      "adapter": null
     },
     {
       "urm_id": "btech_uv50x3",
@@ -383,7 +394,8 @@
         "AM"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "icom_ict70a",
@@ -410,7 +422,8 @@
         "NFM"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "icom_icv86",
@@ -434,7 +447,8 @@
         "NFM"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "jifeng_a108plus",
@@ -459,7 +473,8 @@
         "NFM"
       ],
       "transport": "ble",
-      "baud_rate": null
+      "baud_rate": null,
+      "adapter": "xiaomi_ble"
     },
     {
       "urm_id": "jifeng_a208",
@@ -485,7 +500,8 @@
         "NFM"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": null
     },
     {
       "urm_id": "kenwood_thd74",
@@ -517,7 +533,8 @@
         "AM"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "kenwood_thf6a",
@@ -550,7 +567,8 @@
         "SSB"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "kenwood_thk20a",
@@ -573,7 +591,8 @@
         "NFM"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "linton_lt6100",
@@ -600,7 +619,8 @@
         "NFM"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "motorola_cls1410",
@@ -624,7 +644,8 @@
         "NFM"
       ],
       "transport": "serial",
-      "baud_rate": 19200
+      "baud_rate": 19200,
+      "adapter": "chirp"
     },
     {
       "urm_id": "puxing_px888",
@@ -651,7 +672,8 @@
         "NFM"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "qyt_kt8900",
@@ -680,7 +702,8 @@
         "NFM"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "radioddity_gd77",
@@ -709,7 +732,8 @@
         "DMR"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "retevis_h777",
@@ -733,7 +757,8 @@
         "NFM"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "retevis_rt85",
@@ -762,7 +787,8 @@
         "NFM"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "rugged_gmrs5",
@@ -785,7 +811,8 @@
         "NFM"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "tyt_mduv380",
@@ -814,7 +841,8 @@
         "DMR"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "tyt_thuv8000",
@@ -850,7 +878,8 @@
         "FM"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "wouxun_kguv8d",
@@ -878,7 +907,8 @@
         "NFM"
       ],
       "transport": "serial",
-      "baud_rate": 19200
+      "baud_rate": 19200,
+      "adapter": "chirp"
     },
     {
       "urm_id": "wouxun_kguv9d",
@@ -905,7 +935,8 @@
         "NFM"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "xiaomi_wt2",
@@ -928,7 +959,8 @@
         "FM"
       ],
       "transport": "ble",
-      "baud_rate": null
+      "baud_rate": null,
+      "adapter": "xiaomi_ble"
     },
     {
       "urm_id": "yaesu_ft4xr",
@@ -960,7 +992,8 @@
         "NFM"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "yaesu_ft60r",
@@ -988,7 +1021,8 @@
         "AM"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "yaesu_ft65",
@@ -1015,7 +1049,8 @@
         "NFM"
       ],
       "transport": "serial",
-      "baud_rate": 9600
+      "baud_rate": 9600,
+      "adapter": "chirp"
     },
     {
       "urm_id": "yaesu_vx8r",
@@ -1040,7 +1075,8 @@
         "WFM"
       ],
       "transport": "serial",
-      "baud_rate": 38400
+      "baud_rate": 38400,
+      "adapter": "chirp"
     }
   ]
 }
